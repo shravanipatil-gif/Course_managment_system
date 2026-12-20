@@ -1,0 +1,273 @@
+body 
+{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+}
+
+
+.college-header
+{
+    background-color: #153657;
+    color: white;
+    padding: 15px 0;
+}
+
+.college-logo
+{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-circle
+{
+    background-color: #f4bd38;
+    color: #153657;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.college-logo h3
+{
+    font-size: 20px;
+    margin: 0;
+}
+
+.college-logo p 
+{
+    font-size: 11px;
+    margin: 0;
+}
+
+.college-header nav a 
+{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.college-header nav a:hover 
+{
+    color: #f4bd38;
+}
+
+.hero-section
+{
+    position: relative;
+    min-height: 330px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+.hero-image
+{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+        
+.hero-overlay 
+{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 30, 55, 0.70);
+    z-index: 1;
+}
+.hero-content 
+{
+    position: relative;
+    z-index: 2;
+    padding: 30px;
+    max-width: 750px;
+}
+
+.hero-content h1 
+{
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.hero-content p
+{
+    font-size: 16px;
+    margin-top: 15px;
+}
+.apply-btn
+{
+    display: inline-block;
+    background-color: #f4bd38;
+    color: #153657;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.apply-btn:hover 
+{
+    background-color: white;
+    color: #153657;
+}
+.courses-section 
+{
+    padding: 35px 0;
+    text-align: center;
+}
+
+.courses-section h2 
+{
+    color: #153657;
+    font-weight: bold;
+    font-size: 26px;
+}
+
+.courses-section .subtitle 
+{
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+.course-card 
+{
+    background-color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 25px 15px;
+    height: 100%;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.10);
+    border-bottom: 4px solid #f4bd38;
+}
+
+.course-icon 
+{
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.course-card h5 
+{
+    color: #153657;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.course-card p 
+{
+    color: #555;
+    font-size: 13px;
+    line-height: 1.6;
+}
+.admission-section
+{
+    background-color: #e8f0f8;
+    padding: 35px 15px;
+}
+.admission-section h2 
+{
+    text-align: center;
+    color: #153657;
+    font-size: 26px;
+    font-weight: bold;
+}
+.admission-section .subtitle 
+{
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+.admission-form 
+{
+    background-color: white;
+    padding: 25px;
+    max-width: 550px;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+}
+.admission-form label 
+{
+    color: #153657;
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+.admission-form .form-select
+{
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.submit-btn
+{
+    width: 100%;
+    background-color: #153657;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+.submit-btn:hover
+{
+    background-color: #f4bd38;
+    color: #153657;
+}
+
+.college-footer 
+{
+    background-color: #153657;
+    color: white;
+    text-align: center;
+    padding: 25px 10px 10px;
+    font-size: 12px;
+}
+.college-footer h5 
+{
+    font-size: 15px;
+    font-weight: bold;
+}
+.footer-bottom 
+{
+    border-top: 1px solid rgba(255,255,255,0.2);
+    margin-top: 15px;
+    padding-top: 10px;
+}
+@media (max-width: 768px) 
+{
+.college-header .header-content 
+{
+    flex-direction: column;
+    gap: 15px;
+}
+.college-header nav 
+{
+    text-align: center;
+}
+.college-header nav a
+{
+    margin: 5px;
+    display: inline-block;
+}
+.hero-content h1
+{
+    font-size: 27px;
+}
+
+}

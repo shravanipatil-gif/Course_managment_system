@@ -1,0 +1,97 @@
+
+body {
+    /* background-color: rgb(115, 103, 185);
+    margin-top: 100px;
+    margin-right: 100px;
+    margin-left: 100px; */
+    background-color: rgb(115, 103, 185);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial;
+}
+
+.container1 
+{
+    text-align: center;
+    background-color: white;
+    height: 25% ;
+    padding:15px;
+    border-radius: 15px;
+    display: inline-block;
+    width: 400px;
+}  
+
+/* div 
+{
+    background-color: rgb(255, 244, 255);
+   color: rgb(183, 75, 233);
+    text-decoration: none;
+    height: 50% ;
+    padding: 10px;
+    display: block;
+    text-align: center;
+    border-radius: 15px;
+    justify-content: center;
+    width: 75%;
+
+} */
+    
+h1
+{
+    color: #333;
+}
+
+h4
+{
+    color: gray;
+    font-weight: normal;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: rgb(100, 120, 230);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+h3
+{
+    text-align: center;
+    color: grey;
+}
+
+h5
+{
+    text-align: center;
+    color: grey;
+}
+
+.c1, .c2 {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+a
+{
+    color: rgb(100, 120, 230);
+    text-decoration: none;
+    font-weight: bold;
+}
