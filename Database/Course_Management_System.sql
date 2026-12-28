@@ -394,3 +394,4 @@ VALUES
 
 
  
+select * from courses;
