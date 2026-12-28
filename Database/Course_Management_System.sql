@@ -27,7 +27,7 @@ CREATE TABLE courses (
     start_date DATE NOT NULL,
     end_date DATE NOT NULL,
     total_planned_hours DECIMAL(8,2)NOT NULL,
-    status ENUM('upcoming', 'ongoing', 'completed.') DEFAULT 'upcoming',
+    status ENUM('upcoming', 'ongoing', 'completed') DEFAULT 'upcoming',
 
     CONSTRAINT pk_courses
         PRIMARY KEY (course_id),
@@ -47,7 +47,7 @@ CREATE TABLE modules (
     module_name VARCHAR(150) NOT NULL,
     description VARCHAR(150) NOT NULL,
     planned_hours DECIMAL(8,2)NOT NULL,
-    status ENUM('upcoming', 'ongoing', 'completed.') DEFAULT 'upcoming',
+    status ENUM('upcoming', 'ongoing', 'completed') DEFAULT 'upcoming',
 
     CONSTRAINT pk_modules
         PRIMARY KEY (module_id),
@@ -392,5 +392,21 @@ VALUES
  2.00, 'Lecture completed successfully', 'pending');
 
 
+CREATE TABLE weekly_schedules (
+    weekly_schedule_id INT PRIMARY KEY AUTO_INCREMENT,
+    course_id INT NOT NULL,
+    module_id INT NOT NULL,
+    start_date DATE NOT NULL,
+    end_date DATE NOT NULL,
+    working_days JSON NOT NULL,
+    sessions JSON NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
 
+    FOREIGN KEY (course_id)
+        REFERENCES courses(course_id),
+
+    FOREIGN KEY (module_id)
+        REFERENCES modules(module_id)
+);
+ 
  
