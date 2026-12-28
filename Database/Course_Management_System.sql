@@ -410,3 +410,45 @@ CREATE TABLE weekly_schedules (
 );
  
  
+ INSERT INTO weekly_schedules
+(
+    course_id,
+    module_id,
+    start_date,
+    end_date,
+    working_days,
+    sessions
+)
+VALUES
+(
+    1,
+    1,
+    '2026-01-05',
+    '2026-01-10',
+    JSON_ARRAY(
+        'Monday',
+        'Tuesday',
+        'Wednesday',
+        'Thursday',
+        'Friday',
+        'Saturday'
+    ),
+    JSON_ARRAY(
+        JSON_OBJECT(
+            'session_name', 'Java Theory',
+            'start_time', '09:00:00',
+            'end_time', '11:00:00'
+        ),
+        JSON_OBJECT(
+            'session_name', 'Java Practical',
+            'start_time', '11:30:00',
+            'end_time', '13:30:00'
+        ),
+        JSON_OBJECT(
+            'session_name', 'Lab Practice',
+            'start_time', '14:30:00',
+            'end_time', '17:00:00'
+        )
+    )
+);
+ 
