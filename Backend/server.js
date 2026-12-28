@@ -1,8 +1,8 @@
 const express = require('express')
 const dotenv = require('dotenv')
 dotenv.config()
-const staffRouter = require('./staff')
-const coursesRouter = require('./courses')
+const staffRouter = require('./routes/staff')
+const coursesRouter = require('./routes/courses')
 
 const app = express()
 app.use(express.json())
