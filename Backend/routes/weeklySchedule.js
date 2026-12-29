@@ -1,15 +1,16 @@
 const express = require('express')
 const db = require('../utils/db')
 const { success, error } = require('../utils/apiResponse')
+const {authenticate , authorize}= require('../utils/authenticate')
 const router = express.Router()
 
-router.get("/", async (req, res) => {
+router.get("/",authenticate, async (req, res) => {
     const sql = "SELECT * FROM weekly_schedules"
     const [rows] = await db.execute(sql)
     res.json(success(rows))
 })
 
-router.get("/:weeklyScheduleId", async (req, res) => {
+router.get("/:weeklyScheduleId",authenticate, async (req, res) => {
     const sql = `SELECT * FROM weekly_schedules WHERE weekly_schedule_id = ?`
     const [rows] = await db.execute(sql,[req.params.weeklyScheduleId])
     if (rows[0])
@@ -19,7 +20,7 @@ router.get("/:weeklyScheduleId", async (req, res) => {
 })
 
 
-router.post("/", async (req, res) => {
+router.post("/",authenticate, authorize("admin"), async (req, res) => {
     const sql = `INSERT INTO weekly_schedules
         (course_id, module_id, start_date, end_date, working_days,sessions)
         VALUES (?, ?, ?, ?, ?, ?)`
@@ -33,7 +34,7 @@ router.post("/", async (req, res) => {
         res.json(error("Weekly Schedule Not Saved"))
 })
 
-router.put("/:weeklyScheduleId", async (req, res) => {
+router.put("/:weeklyScheduleId",authenticate, authorize("admin"), async (req, res) => {
     const sql = `UPDATE weekly_schedules
                     SET course_id = ?,
                     module_id = ?,
@@ -50,7 +51,7 @@ router.put("/:weeklyScheduleId", async (req, res) => {
     }))
 })
 
-router.delete("/:weeklyScheduleId", async (req, res) => {
+router.delete("/:weeklyScheduleId",authenticate, authorize("admin"), async (req, res) => {
     const sql = `DELETE FROM weekly_schedules WHERE weekly_schedule_id = ?`
     const [result] = await db.execute(
         sql,
