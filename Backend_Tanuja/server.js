@@ -1,0 +1,15 @@
+const express = require('express')
+const dotenv = require('dotenv')
+dotenv.config()
+const modulesRouter = require('./routes/moduleRoutes')
+const scheduleRouter = require('./routes/scheduleRoutes')
+const authRouter = require('./routes/auth')
+const app = express()
+app.use(express.json())
+app.use("/module", modulesRouter)
+app.use("/schedule", scheduleRouter)
+app.use('/login', authRouter)
+app.listen(process.env.PORT, (err) => {
+    console.log(`Server started at port ${process.env.PORT}`)
+})
+
